@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    anchor-name: --some-anchor;
+}
+
+a:hover{
+    anchor-name: --some-anchor;
+}
+
+a{  
+    font-size: 2rem;
+    color: white;
+    border:2px solid rgba(255, 255, 255, 0);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.anchor{
+    background-color: white;
+    border-radius: 10px;
+    position: absolute;
+    top: anchor(top);
+    left: anchor(left);
+    bottom: anchor(bottom);
+    right: anchor(right);
+    pointer-events: none;
+    position-anchor: --some-anchor;
+    transition: all 0.3s linear;
+    mix-blend-mode: difference;
+}
+
